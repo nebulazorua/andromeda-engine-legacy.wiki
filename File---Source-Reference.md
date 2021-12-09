@@ -11,4 +11,4 @@ Once a skin is in there, reload the game and it should be registered.
 
 Characters are in assets/characters. Spritesheets go into characters/images, json files into characters/data, and icons into characters/icons
 
-TODO: update
+To load a modchart, make a file named 'modchart.lua' in the song's directory
