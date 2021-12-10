@@ -6,3 +6,5 @@ Properties are set like `object.property = value`
 Methods are called like `object:method(arg1,arg2,...)`
 
 There are also some global functions and variables
+
+TODO: list them
