@@ -1,6 +1,5 @@
 Andromeda's Lua API works with 'objects', similar to lua systems like Roblox.
-Most global variables have a class and properties associated with it. This is a list of all of them and their properties.
-Some classes 'inherit' from other classes, meaning they share properties and methods with them.
+Most global variables have a class and properties associated with it. You can find the individual objects on the sidebar
 
 Properties are set like `object.property = value`
 
