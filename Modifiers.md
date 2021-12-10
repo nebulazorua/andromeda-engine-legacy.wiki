@@ -34,8 +34,8 @@ Whenever a name has [num], replace it with the receptor's number. 0 for left, 1 
 |transform[num]Y|Moves a receptor and it's notes on the Y axis
 |transform[num]Z|Moves a receptor and it's notes on the Z axis
 
-These next ones are camera ones. All of these should have a camera name prefixed before it. An example would be instead of Pitch, it'd be gameCamPitch
-These modifiers should be appplied to player 0.
+These next ones are camera ones. All of these should have a camera name prefixed before it. An example would be instead of Pitch, it'd be gameCamPitch.
+These modifiers should be applied to player 0.
 
 The available camera names are gameCam, hudCam and noteCam
 
