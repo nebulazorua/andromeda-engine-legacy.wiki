@@ -6,7 +6,8 @@ Properties are set like `object.property = value`
 
 Methods are called like `object:method(arg1,arg2,...)`
 
-In the method table, arguments are listed like `[type] [argument name]`
+Methods are listed like 
+`returnType` methodName(`argType` arg1)
 
 There are also some global functions.
 TODO: list em
