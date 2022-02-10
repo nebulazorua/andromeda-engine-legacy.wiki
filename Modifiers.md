@@ -8,7 +8,7 @@ Whenever a name has [num], replace it with the receptor's number. 0 for left, 1 
 |drunk|Makes the receptors and notes sway back and forth horizontally  
 |tipsy|Makes the receptors and notes sway back and forth vertically
 |tipsySpeed|Increases the speed of the 'tipsy' modifier
-|drunkSpeed|Increases the speed of the 'tipsy' modifier
+|drunkSpeed|Increases the speed of the 'drunk' modifier
 |reverse|Swaps the scroll direction of all of the notes
 |split|Reverses the scroll direction for the right-most half
 |alternate|Reverses the scroll direction for each even-numbered receptor
