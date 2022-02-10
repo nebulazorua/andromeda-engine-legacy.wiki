@@ -33,6 +33,24 @@ Whenever a name has [num], replace it with the receptor's number. 0 for left, 1 
 |transform[num]X|Moves a receptor and it's notes on the X axis
 |transform[num]Y|Moves a receptor and it's notes on the Y axis
 |transform[num]Z|Moves a receptor and it's notes on the Z axis
+|boost|Notes stop at the bottom, and accelerate towards the receptors
+|brake|Notes start off quicker, and decelerate towrads the receptors
+|wave|Notes wave up and down while going towards the receptors
+|confusion|Sets the angle of all notes and receptors
+|receptor[num]Angle|Sets the angle of the receptor with the specified direction
+|note[num]Angle|Sets the angle of the notes with the specified direction
+|confusion[num]|Sets the angle of the notes and receptors with the specified direction
+|beat|Makes the notes and receptors dance to the beat :)
+|rotateX|Rotates notes and receptors on the X axis
+|rotateY|Rotates notes and receptors on the Y axis
+|rotateZ|Rotates notes and receptors on the Z axis
+|centerrotateX|Rotates notes and receptors on the X axis with the origin at the middle of the screen
+|centerrotateY|Rotates notes and receptors on the Y axis with the origin at the middle of the screen
+|centerrotateZ|Rotates notes and receptors on the Z axis with the origin at the middle of the screen
+|localrotateX|Rotates notes and receptors on the X axis with the origin at the middle of the player's receptors
+|localrotateY|Rotates notes and receptors on the Y axis with the origin at the middle of the player's receptors
+|localrotateZ|Rotates notes and receptors on the Z axis with the origin at the middle of the player's receptors
+|opponentSwap|Moves the notes towards the other player's side
 
 These next ones are camera ones. All of these should have a camera name prefixed before it. An example would be instead of Pitch, it'd be gameCamPitch.
 These modifiers should be applied to player 0.
